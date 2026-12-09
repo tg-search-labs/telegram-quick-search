@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telegram Quick Search</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>🔍 Telegram</h1>
+        <p class="sub">Quick search via <code>kw_</code> deep links</p>
+      </header>
+
+      <section class="search">
+        <label for="keyword">Keyword</label>
+        <div class="row">
+          <input
+            id="keyword"
+            type="search"
+            placeholder="Type and press Enter…"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button id="go" type="button">Go</button>
+        </div>
+      </section>
+
+      <section class="options">
+        <label class="switch">
+          <input id="floatEnabled" type="checkbox" />
+          <span>Floating selection button on pages</span>
+        </label>
+
+        <fieldset>
+          <legend>Open with</legend>
+          <label class="radio">
+            <input type="radio" name="scheme" value="web" checked />
+            <span>Web (t.me)</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="scheme" value="desktop" />
+            <span>Telegram Desktop (tg://)</span>
+          </label>
+        </fieldset>
+
+        <label for="bot">Target bot username</label>
+        <div class="row">
+          <span class="at">@</span>
+          <input id="bot" type="text" spellcheck="false" />
+          <button id="resetBot" type="button" class="ghost">Reset</button>
+        </div>
+        <p id="botHint" class="hint"></p>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
