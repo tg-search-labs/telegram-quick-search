@@ -4,7 +4,7 @@
 
 **telegram-quick-search** 让你在网页上划词或输入关键词后，一键跳转到 Telegram 搜索机器人。项目提供 **Chrome / Edge / Brave Manifest V3 扩展** 与 **Tampermonkey / Violentmonkey 油猴脚本** 两种形态。
 
-默认对接 [@cqbot](https://t.me/cqbot)：面向频道检索、22 类内容分类浏览，并支持视频时长等筛选。本仓库只实现 **客户端 `kw_` 深链编码**，Bot 服务由运营方独立部署。
+默认对接公开搜索机器人 [@cqbot](https://t.me/cqbot)（支持多分类频道检索与视频时长筛选），你也可以在扩展弹窗或油猴菜单中切换为任意其他兼容的 Telegram 机器人。
 
 ## `kw_` 协议说明
 
@@ -14,7 +14,7 @@ Telegram 的 `/start` 参数最长 **64 字符**。关键词编码方式为：
 /start kw_<base64url(UTF-8 关键词，最多 45 字节)>
 ```
 
-与后端一致的规则：
+深链编码格式说明：
 
 1. 连续空白折叠为单个空格并 `trim`。
 2. 关键词为空时，扩展使用 `gh_ext`，油猴脚本使用 `gh_userscript`。

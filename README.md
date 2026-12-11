@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 **telegram-quick-search** sends your selected text (or a typed keyword) to a Telegram search bot in one step. It ships as a **Manifest V3 browser extension** (Chrome, Edge, Brave) and a **Tampermonkey / Violentmonkey userscript**.
 
-Default target: [@cqbot](https://t.me/cqbot) — a Telegram search bot oriented toward channel discovery, multi-category browsing, and optional video duration filters. This repository only implements the **client-side deep-link encoder**; the bot itself is operated separately.
+Default target: [@cqbot](https://t.me/cqbot) — a public Telegram search bot supporting multi-category channel discovery and video duration filters. You can also point the extension or userscript to any compatible Telegram bot in settings.
 
 ## Why `kw_` deep links?
 
@@ -14,7 +14,7 @@ Telegram `/start` payloads are capped at **64 characters**. This project encodes
 /start kw_<base64url(utf8 keyword, max 45 bytes)>
 ```
 
-Rules (must match the bot backend):
+URL encoding specification:
 
 1. Collapse consecutive whitespace, then trim.
 2. If the keyword is empty, open `?start=gh_ext` (extension) or `?start=gh_userscript` (userscript).
