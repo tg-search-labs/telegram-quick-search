@@ -2,10 +2,12 @@
 // @name         Telegram Quick Search
 // @name:zh-CN   Telegram 快捷搜索
 // @namespace    https://github.com/tg-search-labs
-// @version      1.0.0
+// @version      1.0.1
 // @description  Select text on any page and search Telegram via kw_ deep links (@cqbot by default)
 // @description:zh-CN  网页划词一键跳转 Telegram 搜索（默认 @cqbot，支持 kw_ 深链协议）
 // @author       tg-search-labs
+// @homepageURL  https://tg-search-labs.github.io/
+// @supportURL   https://github.com/tg-search-labs/telegram-quick-search/issues
 // @license      MIT
 // @match        *://*/*
 // @grant        GM_setValue
